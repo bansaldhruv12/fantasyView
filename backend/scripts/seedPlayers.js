@@ -13,9 +13,10 @@ async function seedPlayers() {
 
     for (const player of players) {
       console.log(`Seeding: ${player.name}`);
+      const { _id, __v, ...playerData } = player;
       await Player.findOneAndUpdate(
-        { name: player.name },
-        player,
+        { name: playerData.name },
+        playerData,
         { upsert: true, new: true, setDefaultsOnInsert: true }
       );
       count++;
