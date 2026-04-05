@@ -1,0 +1,3000 @@
+[{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac6e4"
+  },
+  "name": "Akeal Hosein",
+  "role": "Bowler",
+  "currentTeam": "Chennai Super Kings",
+  "teamCode": "CSK",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Akeal Hosein.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac6e5"
+  },
+  "name": "Aman Khan",
+  "role": "All-Rounder",
+  "currentTeam": "Chennai Super Kings",
+  "teamCode": "CSK",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Aman Khan.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac6e6"
+  },
+  "name": "Anshul Kamboj",
+  "role": "Bowler",
+  "currentTeam": "Chennai Super Kings",
+  "teamCode": "CSK",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Anshul Kamboj.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac6e7"
+  },
+  "name": "Ayush Mhatre",
+  "role": "Batsman",
+  "currentTeam": "Chennai Super Kings",
+  "teamCode": "CSK",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Ayush Mhatre.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac6e8"
+  },
+  "name": "Dewald Brevis",
+  "role": "Batsman",
+  "currentTeam": "Chennai Super Kings",
+  "teamCode": "CSK",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Dewald Brevis.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac6e9"
+  },
+  "name": "Gurjapneet Singh",
+  "role": "Bowler",
+  "currentTeam": "Chennai Super Kings",
+  "teamCode": "CSK",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Gurjapneet Singh.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac6ea"
+  },
+  "name": "Jamie Overton",
+  "role": "All-Rounder",
+  "currentTeam": "Chennai Super Kings",
+  "teamCode": "CSK",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Jamie Overton.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac6eb"
+  },
+  "name": "Kartik Sharma",
+  "role": "Wicket-Keeper",
+  "currentTeam": "Chennai Super Kings",
+  "teamCode": "CSK",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Kartik Sharma.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac6ec"
+  },
+  "name": "Khaleel Ahmed",
+  "role": "Bowler",
+  "currentTeam": "Chennai Super Kings",
+  "teamCode": "CSK",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Khaleel Ahmed.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac6ed"
+  },
+  "name": "MS Dhoni",
+  "role": "Wicket-Keeper",
+  "currentTeam": "Chennai Super Kings",
+  "teamCode": "CSK",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/MS Dhoni.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac6ee"
+  },
+  "name": "Matt Henry",
+  "role": "Bowler",
+  "currentTeam": "Chennai Super Kings",
+  "teamCode": "CSK",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Matt Henry.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac6ef"
+  },
+  "name": "Matthew William Short",
+  "role": "All-Rounder",
+  "currentTeam": "Chennai Super Kings",
+  "teamCode": "CSK",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Matthew William Short.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac6f0"
+  },
+  "name": "Mukesh Choudhary",
+  "role": "Bowler",
+  "currentTeam": "Chennai Super Kings",
+  "teamCode": "CSK",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Mukesh Choudhary.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac6f1"
+  },
+  "name": "Noor Ahmad",
+  "role": "Bowler",
+  "currentTeam": "Chennai Super Kings",
+  "teamCode": "CSK",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Noor Ahmad.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac6f2"
+  },
+  "name": "Prashant Veer",
+  "role": "All-Rounder",
+  "currentTeam": "Chennai Super Kings",
+  "teamCode": "CSK",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Prashant Veer.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac6f3"
+  },
+  "name": "Rahul Chahar",
+  "role": "Bowler",
+  "currentTeam": "Chennai Super Kings",
+  "teamCode": "CSK",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Rahul Chahar.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac6f4"
+  },
+  "name": "Ramakrishna Ghosh",
+  "role": "All-Rounder",
+  "currentTeam": "Chennai Super Kings",
+  "teamCode": "CSK",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Ramakrishna Ghosh.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac6f5"
+  },
+  "name": "Ruturaj Gaikwad",
+  "role": "Batsman",
+  "currentTeam": "Chennai Super Kings",
+  "teamCode": "CSK",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Ruturaj Gaikwad.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac6f6"
+  },
+  "name": "Sanju Samson",
+  "role": "Wicket-Keeper",
+  "currentTeam": "Chennai Super Kings",
+  "teamCode": "CSK",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Sanju Samson.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac6f7"
+  },
+  "name": "Sarfaraz Khan",
+  "role": "Batsman",
+  "currentTeam": "Chennai Super Kings",
+  "teamCode": "CSK",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Sarfaraz Khan.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac6f8"
+  },
+  "name": "Shivam Dube",
+  "role": "All-Rounder",
+  "currentTeam": "Chennai Super Kings",
+  "teamCode": "CSK",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Shivam Dube.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac6f9"
+  },
+  "name": "Shreyas Gopal",
+  "role": "Bowler",
+  "currentTeam": "Chennai Super Kings",
+  "teamCode": "CSK",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Shreyas Gopal.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac6fa"
+  },
+  "name": "Spencer Johnson",
+  "role": "Bowler",
+  "currentTeam": "Chennai Super Kings",
+  "teamCode": "CSK",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Spencer Johnson.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac6fb"
+  },
+  "name": "Urvil Patel",
+  "role": "Wicket-Keeper",
+  "currentTeam": "Chennai Super Kings",
+  "teamCode": "CSK",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Urvil Patel.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac6fc"
+  },
+  "name": "Zak Foulkes",
+  "role": "All-Rounder",
+  "currentTeam": "Chennai Super Kings",
+  "teamCode": "CSK",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Zak Foulkes.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac6fd"
+  },
+  "name": "Abishek Porel",
+  "role": "Wicket-Keeper",
+  "currentTeam": "Delhi Capitals",
+  "teamCode": "DC",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Abishek Porel.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac6fe"
+  },
+  "name": "Ajay Mandal",
+  "role": "All-Rounder",
+  "currentTeam": "Delhi Capitals",
+  "teamCode": "DC",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Ajay Mandal.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac6ff"
+  },
+  "name": "Ashutosh Sharma",
+  "role": "All-Rounder",
+  "currentTeam": "Delhi Capitals",
+  "teamCode": "DC",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Ashutosh Sharma.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac700"
+  },
+  "name": "Auqib Nabi",
+  "role": "Bowler",
+  "currentTeam": "Delhi Capitals",
+  "teamCode": "DC",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Auqib Nabi.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac701"
+  },
+  "name": "Axar Patel",
+  "role": "All-Rounder",
+  "currentTeam": "Delhi Capitals",
+  "teamCode": "DC",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Axar Patel.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac702"
+  },
+  "name": "Ben Duckett",
+  "role": "Wicket-Keeper",
+  "currentTeam": "Delhi Capitals",
+  "teamCode": "DC",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Ben Duckett.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac703"
+  },
+  "name": "David Miller",
+  "role": "Batsman",
+  "currentTeam": "Delhi Capitals",
+  "teamCode": "DC",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/David Miller.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac704"
+  },
+  "name": "Dushmantha Chameera",
+  "role": "Bowler",
+  "currentTeam": "Delhi Capitals",
+  "teamCode": "DC",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Dushmantha Chameera.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac705"
+  },
+  "name": "KL Rahul",
+  "role": "Wicket-Keeper",
+  "currentTeam": "Delhi Capitals",
+  "teamCode": "DC",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/KL Rahul.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac706"
+  },
+  "name": "Karun Nair",
+  "role": "Batsman",
+  "currentTeam": "Delhi Capitals",
+  "teamCode": "DC",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Karun Nair.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac707"
+  },
+  "name": "Kuldeep Yadav",
+  "role": "Bowler",
+  "currentTeam": "Delhi Capitals",
+  "teamCode": "DC",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Kuldeep Yadav.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac708"
+  },
+  "name": "Kyle Jamieson",
+  "role": "Bowler",
+  "currentTeam": "Delhi Capitals",
+  "teamCode": "DC",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Kyle Jamieson.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac709"
+  },
+  "name": "Lungisani Ngidi",
+  "role": "Bowler",
+  "currentTeam": "Delhi Capitals",
+  "teamCode": "DC",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Lungisani Ngidi.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac70a"
+  },
+  "name": "Madhav Tiwari",
+  "role": "All-Rounder",
+  "currentTeam": "Delhi Capitals",
+  "teamCode": "DC",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Madhav Tiwari.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac70b"
+  },
+  "name": "Mitchell Starc",
+  "role": "Bowler",
+  "currentTeam": "Delhi Capitals",
+  "teamCode": "DC",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Mitchell Starc.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac70c"
+  },
+  "name": "Mukesh Kumar",
+  "role": "Bowler",
+  "currentTeam": "Delhi Capitals",
+  "teamCode": "DC",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Mukesh Kumar.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac70d"
+  },
+  "name": "Nitish Rana",
+  "role": "All-Rounder",
+  "currentTeam": "Delhi Capitals",
+  "teamCode": "DC",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Nitish Rana.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac70e"
+  },
+  "name": "Pathum Nissanka",
+  "role": "Batsman",
+  "currentTeam": "Delhi Capitals",
+  "teamCode": "DC",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Pathum Nissanka.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac70f"
+  },
+  "name": "Prithvi Shaw",
+  "role": "Batsman",
+  "currentTeam": "Delhi Capitals",
+  "teamCode": "DC",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Prithvi Shaw.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac710"
+  },
+  "name": "Sahil Parakh",
+  "role": "Batsman",
+  "currentTeam": "Delhi Capitals",
+  "teamCode": "DC",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Sahil Parakh.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac711"
+  },
+  "name": "Sameer Rizvi",
+  "role": "All-Rounder",
+  "currentTeam": "Delhi Capitals",
+  "teamCode": "DC",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Sameer Rizvi.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac712"
+  },
+  "name": "T. Natarajan",
+  "role": "Bowler",
+  "currentTeam": "Delhi Capitals",
+  "teamCode": "DC",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/T. Natarajan.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac713"
+  },
+  "name": "Tripurana Vijay",
+  "role": "All-Rounder",
+  "currentTeam": "Delhi Capitals",
+  "teamCode": "DC",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Tripurana Vijay.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac714"
+  },
+  "name": "Tristan Stubbs",
+  "role": "Wicket-Keeper",
+  "currentTeam": "Delhi Capitals",
+  "teamCode": "DC",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Tristan Stubbs.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac715"
+  },
+  "name": "Vipraj Nigam",
+  "role": "All-Rounder",
+  "currentTeam": "Delhi Capitals",
+  "teamCode": "DC",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Vipraj Nigam.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac716"
+  },
+  "name": "Anuj Rawat",
+  "role": "Wicket-Keeper",
+  "currentTeam": "Gujarat Titans",
+  "teamCode": "GT",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Anuj Rawat.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac717"
+  },
+  "name": "Ashok Sharma",
+  "role": "Bowler",
+  "currentTeam": "Gujarat Titans",
+  "teamCode": "GT",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Ashok Sharma.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac718"
+  },
+  "name": "Glenn Phillips",
+  "role": "Batsman",
+  "currentTeam": "Gujarat Titans",
+  "teamCode": "GT",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Glenn Phillips.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac719"
+  },
+  "name": "Gurnoor Singh Brar",
+  "role": "Bowler",
+  "currentTeam": "Gujarat Titans",
+  "teamCode": "GT",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Gurnoor Singh Brar.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac71a"
+  },
+  "name": "Ishant Sharma",
+  "role": "Bowler",
+  "currentTeam": "Gujarat Titans",
+  "teamCode": "GT",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Ishant Sharma.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac71b"
+  },
+  "name": "Jason Holder",
+  "role": "All-Rounder",
+  "currentTeam": "Gujarat Titans",
+  "teamCode": "GT",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Jason Holder.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac71c"
+  },
+  "name": "Jayant Yadav",
+  "role": "All-Rounder",
+  "currentTeam": "Gujarat Titans",
+  "teamCode": "GT",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Jayant Yadav.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac71d"
+  },
+  "name": "Jos Buttler",
+  "role": "Wicket-Keeper",
+  "currentTeam": "Gujarat Titans",
+  "teamCode": "GT",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Jos Buttler.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac71e"
+  },
+  "name": "Kagiso Rabada",
+  "role": "Bowler",
+  "currentTeam": "Gujarat Titans",
+  "teamCode": "GT",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Kagiso Rabada.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac71f"
+  },
+  "name": "Kulwant Khejroliya",
+  "role": "Bowler",
+  "currentTeam": "Gujarat Titans",
+  "teamCode": "GT",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Kulwant Khejroliya.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac720"
+  },
+  "name": "Kumar Kushagra",
+  "role": "Wicket-Keeper",
+  "currentTeam": "Gujarat Titans",
+  "teamCode": "GT",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Kumar Kushagra.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac721"
+  },
+  "name": "Luke Wood",
+  "role": "Bowler",
+  "currentTeam": "Gujarat Titans",
+  "teamCode": "GT",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Luke Wood.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac722"
+  },
+  "name": "Manav Suthar",
+  "role": "Bowler",
+  "currentTeam": "Gujarat Titans",
+  "teamCode": "GT",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Manav Suthar.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac723"
+  },
+  "name": "Mohammed Siraj",
+  "role": "Bowler",
+  "currentTeam": "Gujarat Titans",
+  "teamCode": "GT",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Mohammed Siraj.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac724"
+  },
+  "name": "Mohd. Arshad Khan",
+  "role": "All-Rounder",
+  "currentTeam": "Gujarat Titans",
+  "teamCode": "GT",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Mohd. Arshad Khan.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac725"
+  },
+  "name": "Nishant Sindhu",
+  "role": "All-Rounder",
+  "currentTeam": "Gujarat Titans",
+  "teamCode": "GT",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Nishant Sindhu.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac726"
+  },
+  "name": "Prasidh Krishna",
+  "role": "Bowler",
+  "currentTeam": "Gujarat Titans",
+  "teamCode": "GT",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Prasidh Krishna.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac727"
+  },
+  "name": "Rahul Tewatia",
+  "role": "Bowler",
+  "currentTeam": "Gujarat Titans",
+  "teamCode": "GT",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Rahul Tewatia.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac728"
+  },
+  "name": "Rashid Khan",
+  "role": "Bowler",
+  "currentTeam": "Gujarat Titans",
+  "teamCode": "GT",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Rashid Khan.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac729"
+  },
+  "name": "Sai Kishore",
+  "role": "All-Rounder",
+  "currentTeam": "Gujarat Titans",
+  "teamCode": "GT",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Sai Kishore.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac72a"
+  },
+  "name": "Sai Sudharsan",
+  "role": "All-Rounder",
+  "currentTeam": "Gujarat Titans",
+  "teamCode": "GT",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Sai Sudharsan.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac72b"
+  },
+  "name": "Shahrukh Khan",
+  "role": "All-Rounder",
+  "currentTeam": "Gujarat Titans",
+  "teamCode": "GT",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Shahrukh Khan.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac72c"
+  },
+  "name": "Shubman Gill",
+  "role": "Batsman",
+  "currentTeam": "Gujarat Titans",
+  "teamCode": "GT",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Shubman Gill.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac72d"
+  },
+  "name": "Tom Banton",
+  "role": "Wicket-Keeper",
+  "currentTeam": "Gujarat Titans",
+  "teamCode": "GT",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Tom Banton.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac72e"
+  },
+  "name": "Washington Sundar",
+  "role": "All-Rounder",
+  "currentTeam": "Gujarat Titans",
+  "teamCode": "GT",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Washington Sundar.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac72f"
+  },
+  "name": "Ajinkya Rahane",
+  "role": "Batsman",
+  "currentTeam": "Kolkata Knight Riders",
+  "teamCode": "KKR",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Ajinkya Rahane.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac730"
+  },
+  "name": "Angkrish Raghuvanshi",
+  "role": "Batsman",
+  "currentTeam": "Kolkata Knight Riders",
+  "teamCode": "KKR",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Angkrish Raghuvanshi.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac731"
+  },
+  "name": "Anukul Roy",
+  "role": "All-Rounder",
+  "currentTeam": "Kolkata Knight Riders",
+  "teamCode": "KKR",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Anukul Roy.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac732"
+  },
+  "name": "Blessing Muzarabani",
+  "role": "Bowler",
+  "currentTeam": "Kolkata Knight Riders",
+  "teamCode": "KKR",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Blessing Muzarabani.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac733"
+  },
+  "name": "Cameron Green",
+  "role": "All-Rounder",
+  "currentTeam": "Kolkata Knight Riders",
+  "teamCode": "KKR",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Cameron Green.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac734"
+  },
+  "name": "Daksh Kamra",
+  "role": "All-Rounder",
+  "currentTeam": "Kolkata Knight Riders",
+  "teamCode": "KKR",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Daksh Kamra.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac735"
+  },
+  "name": "Finn Allen",
+  "role": "Wicket-Keeper",
+  "currentTeam": "Kolkata Knight Riders",
+  "teamCode": "KKR",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Finn Allen.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac736"
+  },
+  "name": "Kartik Tyagi",
+  "role": "Bowler",
+  "currentTeam": "Kolkata Knight Riders",
+  "teamCode": "KKR",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Kartik Tyagi.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac737"
+  },
+  "name": "Manish Pandey",
+  "role": "Batsman",
+  "currentTeam": "Kolkata Knight Riders",
+  "teamCode": "KKR",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Manish Pandey.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac738"
+  },
+  "name": "Matheesha Pathirana",
+  "role": "Bowler",
+  "currentTeam": "Kolkata Knight Riders",
+  "teamCode": "KKR",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Matheesha Pathirana.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac739"
+  },
+  "name": "Navdeep Saini",
+  "role": "Bowler",
+  "currentTeam": "Kolkata Knight Riders",
+  "teamCode": "KKR",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Navdeep Saini.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac73a"
+  },
+  "name": "Prashant Solanki",
+  "role": "Bowler",
+  "currentTeam": "Kolkata Knight Riders",
+  "teamCode": "KKR",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Prashant Solanki.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac73b"
+  },
+  "name": "Rachin Ravindra",
+  "role": "All-Rounder",
+  "currentTeam": "Kolkata Knight Riders",
+  "teamCode": "KKR",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Rachin Ravindra.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac73c"
+  },
+  "name": "Rahul Tripathi",
+  "role": "Batsman",
+  "currentTeam": "Kolkata Knight Riders",
+  "teamCode": "KKR",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Rahul Tripathi.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac73d"
+  },
+  "name": "Ramandeep Singh",
+  "role": "All-Rounder",
+  "currentTeam": "Kolkata Knight Riders",
+  "teamCode": "KKR",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Ramandeep Singh.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac73e"
+  },
+  "name": "Rinku Singh",
+  "role": "Batsman",
+  "currentTeam": "Kolkata Knight Riders",
+  "teamCode": "KKR",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Rinku Singh.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac73f"
+  },
+  "name": "Rovman Powell",
+  "role": "Batsman",
+  "currentTeam": "Kolkata Knight Riders",
+  "teamCode": "KKR",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Rovman Powell.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac740"
+  },
+  "name": "Sarthak Ranjan",
+  "role": "All-Rounder",
+  "currentTeam": "Kolkata Knight Riders",
+  "teamCode": "KKR",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Sarthak Ranjan.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac741"
+  },
+  "name": "Saurabh Dubey",
+  "role": "Bowler",
+  "currentTeam": "Kolkata Knight Riders",
+  "teamCode": "KKR",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Saurabh Dubey.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac742"
+  },
+  "name": "Sunil Narine",
+  "role": "All-Rounder",
+  "currentTeam": "Kolkata Knight Riders",
+  "teamCode": "KKR",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Sunil Narine.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac743"
+  },
+  "name": "Tejasvi Singh",
+  "role": "Wicket-Keeper",
+  "currentTeam": "Kolkata Knight Riders",
+  "teamCode": "KKR",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Tejasvi Singh.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac744"
+  },
+  "name": "Tim Seifert",
+  "role": "Wicket-Keeper",
+  "currentTeam": "Kolkata Knight Riders",
+  "teamCode": "KKR",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Tim Seifert.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac745"
+  },
+  "name": "Umran Malik",
+  "role": "Bowler",
+  "currentTeam": "Kolkata Knight Riders",
+  "teamCode": "KKR",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Umran Malik.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac746"
+  },
+  "name": "Vaibhav Arora",
+  "role": "Bowler",
+  "currentTeam": "Kolkata Knight Riders",
+  "teamCode": "KKR",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Vaibhav Arora.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac747"
+  },
+  "name": "Varun Chakaravarthy",
+  "role": "Bowler",
+  "currentTeam": "Kolkata Knight Riders",
+  "teamCode": "KKR",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Varun Chakaravarthy.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac748"
+  },
+  "name": "Abdul Samad",
+  "role": "All-Rounder",
+  "currentTeam": "Lucknow Super Giants",
+  "teamCode": "LSG",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Abdul Samad.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac749"
+  },
+  "name": "Aiden Markram",
+  "role": "Batsman",
+  "currentTeam": "Lucknow Super Giants",
+  "teamCode": "LSG",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Aiden Markram.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac74a"
+  },
+  "name": "Akash Singh",
+  "role": "Bowler",
+  "currentTeam": "Lucknow Super Giants",
+  "teamCode": "LSG",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Akash Singh.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac74b"
+  },
+  "name": "Akshat Raghuwanshi",
+  "role": "Batsman",
+  "currentTeam": "Lucknow Super Giants",
+  "teamCode": "LSG",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Akshat Raghuwanshi.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac74c"
+  },
+  "name": "Anrich Nortje",
+  "role": "Bowler",
+  "currentTeam": "Lucknow Super Giants",
+  "teamCode": "LSG",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Anrich Nortje.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac74d"
+  },
+  "name": "Arjun Tendulkar",
+  "role": "Bowler",
+  "currentTeam": "Lucknow Super Giants",
+  "teamCode": "LSG",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Arjun Tendulkar.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac74e"
+  },
+  "name": "Arshin Kulkarni",
+  "role": "All-Rounder",
+  "currentTeam": "Lucknow Super Giants",
+  "teamCode": "LSG",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Arshin Kulkarni.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac74f"
+  },
+  "name": "Avesh Khan",
+  "role": "Bowler",
+  "currentTeam": "Lucknow Super Giants",
+  "teamCode": "LSG",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Avesh Khan.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac750"
+  },
+  "name": "Ayush Badoni",
+  "role": "All-Rounder",
+  "currentTeam": "Lucknow Super Giants",
+  "teamCode": "LSG",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Ayush Badoni.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac751"
+  },
+  "name": "Digvesh Singh",
+  "role": "Bowler",
+  "currentTeam": "Lucknow Super Giants",
+  "teamCode": "LSG",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Digvesh Singh.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac752"
+  },
+  "name": "Himmat Singh",
+  "role": "Batsman",
+  "currentTeam": "Lucknow Super Giants",
+  "teamCode": "LSG",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Himmat Singh.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac753"
+  },
+  "name": "Josh Inglis",
+  "role": "Wicket-Keeper",
+  "currentTeam": "Lucknow Super Giants",
+  "teamCode": "LSG",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Josh Inglis.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac754"
+  },
+  "name": "M. Siddharth",
+  "role": "Bowler",
+  "currentTeam": "Lucknow Super Giants",
+  "teamCode": "LSG",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/M. Siddharth.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac755"
+  },
+  "name": "Matthew Breetzke",
+  "role": "Batsman",
+  "currentTeam": "Lucknow Super Giants",
+  "teamCode": "LSG",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Matthew Breetzke.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac756"
+  },
+  "name": "Mayank Yadav",
+  "role": "Bowler",
+  "currentTeam": "Lucknow Super Giants",
+  "teamCode": "LSG",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Mayank Yadav.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac757"
+  },
+  "name": "Mitchell Marsh",
+  "role": "All-Rounder",
+  "currentTeam": "Lucknow Super Giants",
+  "teamCode": "LSG",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Mitchell Marsh.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac758"
+  },
+  "name": "Mohammad Shami",
+  "role": "Bowler",
+  "currentTeam": "Lucknow Super Giants",
+  "teamCode": "LSG",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Mohammad Shami.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac759"
+  },
+  "name": "Mohsin Khan",
+  "role": "Bowler",
+  "currentTeam": "Lucknow Super Giants",
+  "teamCode": "LSG",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Mohsin Khan.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac75a"
+  },
+  "name": "Mukul Choudhary",
+  "role": "Wicket-Keeper",
+  "currentTeam": "Lucknow Super Giants",
+  "teamCode": "LSG",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Mukul Choudhary.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac75b"
+  },
+  "name": "Naman Tiwari",
+  "role": "Bowler",
+  "currentTeam": "Lucknow Super Giants",
+  "teamCode": "LSG",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Naman Tiwari.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac75c"
+  },
+  "name": "Nicholas Pooran",
+  "role": "Wicket-Keeper",
+  "currentTeam": "Lucknow Super Giants",
+  "teamCode": "LSG",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Nicholas Pooran.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac75d"
+  },
+  "name": "Prince Yadav",
+  "role": "Bowler",
+  "currentTeam": "Lucknow Super Giants",
+  "teamCode": "LSG",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Prince Yadav.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac75e"
+  },
+  "name": "Rishabh Pant",
+  "role": "Wicket-Keeper",
+  "currentTeam": "Lucknow Super Giants",
+  "teamCode": "LSG",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Rishabh Pant.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac75f"
+  },
+  "name": "Shahbaz Ahamad",
+  "role": "All-Rounder",
+  "currentTeam": "Lucknow Super Giants",
+  "teamCode": "LSG",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Shahbaz Ahamad.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac760"
+  },
+  "name": "Wanindu Hasaranga",
+  "role": "All-Rounder",
+  "currentTeam": "Lucknow Super Giants",
+  "teamCode": "LSG",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Wanindu Hasaranga.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac761"
+  },
+  "name": "Allah Ghazanfar",
+  "role": "Bowler",
+  "currentTeam": "Mumbai Indians",
+  "teamCode": "MI",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Allah Ghazanfar.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac762"
+  },
+  "name": "Ashwani Kumar",
+  "role": "Bowler",
+  "currentTeam": "Mumbai Indians",
+  "teamCode": "MI",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Ashwani Kumar.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac763"
+  },
+  "name": "Atharva Ankolekar",
+  "role": "All-Rounder",
+  "currentTeam": "Mumbai Indians",
+  "teamCode": "MI",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Atharva Ankolekar.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac764"
+  },
+  "name": "Corbin Bosch",
+  "role": "All-Rounder",
+  "currentTeam": "Mumbai Indians",
+  "teamCode": "MI",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Corbin Bosch.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac765"
+  },
+  "name": "Danish Malewar",
+  "role": "Batsman",
+  "currentTeam": "Mumbai Indians",
+  "teamCode": "MI",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Danish Malewar.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac766"
+  },
+  "name": "Deepak Chahar",
+  "role": "Bowler",
+  "currentTeam": "Mumbai Indians",
+  "teamCode": "MI",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Deepak Chahar.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac767"
+  },
+  "name": "Hardik Pandya",
+  "role": "All-Rounder",
+  "currentTeam": "Mumbai Indians",
+  "teamCode": "MI",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Hardik Pandya.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac768"
+  },
+  "name": "Jasprit Bumrah",
+  "role": "Bowler",
+  "currentTeam": "Mumbai Indians",
+  "teamCode": "MI",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Jasprit Bumrah.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac769"
+  },
+  "name": "Mayank Markande",
+  "role": "Bowler",
+  "currentTeam": "Mumbai Indians",
+  "teamCode": "MI",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Mayank Markande.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac76a"
+  },
+  "name": "Mayank Rawat",
+  "role": "All-Rounder",
+  "currentTeam": "Mumbai Indians",
+  "teamCode": "MI",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Mayank Rawat.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac76b"
+  },
+  "name": "Mitchell Santner",
+  "role": "All-Rounder",
+  "currentTeam": "Mumbai Indians",
+  "teamCode": "MI",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Mitchell Santner.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac76c"
+  },
+  "name": "Mohammad Izhar",
+  "role": "Bowler",
+  "currentTeam": "Mumbai Indians",
+  "teamCode": "MI",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Mohammad Izhar.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac76d"
+  },
+  "name": "N. Tilak Varma",
+  "role": "Batsman",
+  "currentTeam": "Mumbai Indians",
+  "teamCode": "MI",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/N. Tilak Varma.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac76e"
+  },
+  "name": "Naman Dhir",
+  "role": "All-Rounder",
+  "currentTeam": "Mumbai Indians",
+  "teamCode": "MI",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Naman Dhir.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac76f"
+  },
+  "name": "Quinton de Kock",
+  "role": "Wicket-Keeper",
+  "currentTeam": "Mumbai Indians",
+  "teamCode": "MI",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Quinton de Kock.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac770"
+  },
+  "name": "Raghu Sharma",
+  "role": "Bowler",
+  "currentTeam": "Mumbai Indians",
+  "teamCode": "MI",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Raghu Sharma.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac771"
+  },
+  "name": "Raj Angad Bawa",
+  "role": "All-Rounder",
+  "currentTeam": "Mumbai Indians",
+  "teamCode": "MI",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Raj Angad Bawa.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac772"
+  },
+  "name": "Robin Minz",
+  "role": "Wicket-Keeper",
+  "currentTeam": "Mumbai Indians",
+  "teamCode": "MI",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Robin Minz.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac773"
+  },
+  "name": "Rohit Sharma",
+  "role": "Batsman",
+  "currentTeam": "Mumbai Indians",
+  "teamCode": "MI",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Rohit Sharma.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac774"
+  },
+  "name": "Ryan Rickelton",
+  "role": "Wicket-Keeper",
+  "currentTeam": "Mumbai Indians",
+  "teamCode": "MI",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Ryan Rickelton.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac775"
+  },
+  "name": "Shardul Thakur",
+  "role": "All-Rounder",
+  "currentTeam": "Mumbai Indians",
+  "teamCode": "MI",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Shardul Thakur.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac776"
+  },
+  "name": "Sherfane Rutherford",
+  "role": "Batsman",
+  "currentTeam": "Mumbai Indians",
+  "teamCode": "MI",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Sherfane Rutherford.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac777"
+  },
+  "name": "Surya Kumar Yadav",
+  "role": "Batsman",
+  "currentTeam": "Mumbai Indians",
+  "teamCode": "MI",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Surya Kumar Yadav.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac778"
+  },
+  "name": "Trent Boult",
+  "role": "Bowler",
+  "currentTeam": "Mumbai Indians",
+  "teamCode": "MI",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Trent Boult.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac779"
+  },
+  "name": "Will Jacks",
+  "role": "All-Rounder",
+  "currentTeam": "Mumbai Indians",
+  "teamCode": "MI",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Will Jacks.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac77a"
+  },
+  "name": "Arshdeep Singh",
+  "role": "Bowler",
+  "currentTeam": "Punjab Kings",
+  "teamCode": "PBKS",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Arshdeep Singh.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac77b"
+  },
+  "name": "Azmatullah Omarzai",
+  "role": "All-Rounder",
+  "currentTeam": "Punjab Kings",
+  "teamCode": "PBKS",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Azmatullah Omarzai.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac77c"
+  },
+  "name": "Ben Dwarshuis",
+  "role": "All-Rounder",
+  "currentTeam": "Punjab Kings",
+  "teamCode": "PBKS",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Ben Dwarshuis.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac77d"
+  },
+  "name": "Cooper Connolly",
+  "role": "All-Rounder",
+  "currentTeam": "Punjab Kings",
+  "teamCode": "PBKS",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Cooper Connolly.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac77e"
+  },
+  "name": "Harnoor Pannu",
+  "role": "Batsman",
+  "currentTeam": "Punjab Kings",
+  "teamCode": "PBKS",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Harnoor Pannu.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac77f"
+  },
+  "name": "Harpreet Brar",
+  "role": "All-Rounder",
+  "currentTeam": "Punjab Kings",
+  "teamCode": "PBKS",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Harpreet Brar.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac780"
+  },
+  "name": "Lockie Ferguson",
+  "role": "Bowler",
+  "currentTeam": "Punjab Kings",
+  "teamCode": "PBKS",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Lockie Ferguson.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac781"
+  },
+  "name": "Marco Jansen",
+  "role": "All-Rounder",
+  "currentTeam": "Punjab Kings",
+  "teamCode": "PBKS",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Marco Jansen.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac782"
+  },
+  "name": "Marcus Stoinis",
+  "role": "All-Rounder",
+  "currentTeam": "Punjab Kings",
+  "teamCode": "PBKS",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Marcus Stoinis.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac783"
+  },
+  "name": "Mitch Owen",
+  "role": "All-Rounder",
+  "currentTeam": "Punjab Kings",
+  "teamCode": "PBKS",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Mitch Owen.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac784"
+  },
+  "name": "Musheer Khan",
+  "role": "All-Rounder",
+  "currentTeam": "Punjab Kings",
+  "teamCode": "PBKS",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Musheer Khan.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac785"
+  },
+  "name": "Nehal Wadhera",
+  "role": "Batsman",
+  "currentTeam": "Punjab Kings",
+  "teamCode": "PBKS",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Nehal Wadhera.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac786"
+  },
+  "name": "Prabhsimran Singh",
+  "role": "Wicket-Keeper",
+  "currentTeam": "Punjab Kings",
+  "teamCode": "PBKS",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Prabhsimran Singh.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac787"
+  },
+  "name": "Pravin Dubey",
+  "role": "Bowler",
+  "currentTeam": "Punjab Kings",
+  "teamCode": "PBKS",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Pravin Dubey.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac788"
+  },
+  "name": "Priyansh Arya",
+  "role": "All-Rounder",
+  "currentTeam": "Punjab Kings",
+  "teamCode": "PBKS",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Priyansh Arya.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac789"
+  },
+  "name": "Pyla Avinash",
+  "role": "Batsman",
+  "currentTeam": "Punjab Kings",
+  "teamCode": "PBKS",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Pyla Avinash.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac78a"
+  },
+  "name": "Shashank Singh",
+  "role": "Batsman",
+  "currentTeam": "Punjab Kings",
+  "teamCode": "PBKS",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Shashank Singh.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac78b"
+  },
+  "name": "Shreyas Iyer",
+  "role": "Batsman",
+  "currentTeam": "Punjab Kings",
+  "teamCode": "PBKS",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Shreyas Iyer.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac78c"
+  },
+  "name": "Suryansh Shedge",
+  "role": "All-Rounder",
+  "currentTeam": "Punjab Kings",
+  "teamCode": "PBKS",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Suryansh Shedge.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac78d"
+  },
+  "name": "Vishal Nishad",
+  "role": "Bowler",
+  "currentTeam": "Punjab Kings",
+  "teamCode": "PBKS",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Vishal Nishad.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac78e"
+  },
+  "name": "Vishnu Vinod",
+  "role": "Wicket-Keeper",
+  "currentTeam": "Punjab Kings",
+  "teamCode": "PBKS",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Vishnu Vinod.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac78f"
+  },
+  "name": "Vyshak Vijaykumar",
+  "role": "Bowler",
+  "currentTeam": "Punjab Kings",
+  "teamCode": "PBKS",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Vyshak Vijaykumar.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac790"
+  },
+  "name": "Xavier Bartlett",
+  "role": "Bowler",
+  "currentTeam": "Punjab Kings",
+  "teamCode": "PBKS",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Xavier Bartlett.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac791"
+  },
+  "name": "Yash Thakur",
+  "role": "Bowler",
+  "currentTeam": "Punjab Kings",
+  "teamCode": "PBKS",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Yash Thakur.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac792"
+  },
+  "name": "Yuzvendra Chahal",
+  "role": "Bowler",
+  "currentTeam": "Punjab Kings",
+  "teamCode": "PBKS",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Yuzvendra Chahal.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac793"
+  },
+  "name": "Adam Milne",
+  "role": "Bowler",
+  "currentTeam": "Rajasthan Royals",
+  "teamCode": "RR",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Adam Milne.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac794"
+  },
+  "name": "Aman Rao Perala",
+  "role": "Batsman",
+  "currentTeam": "Rajasthan Royals",
+  "teamCode": "RR",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Aman Rao Perala.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac795"
+  },
+  "name": "Brijesh Sharma",
+  "role": "Bowler",
+  "currentTeam": "Rajasthan Royals",
+  "teamCode": "RR",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Brijesh Sharma.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac796"
+  },
+  "name": "Dasun Shanaka",
+  "role": "All-Rounder",
+  "currentTeam": "Rajasthan Royals",
+  "teamCode": "RR",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Dasun Shanaka.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac797"
+  },
+  "name": "Dhruv Jurel",
+  "role": "Wicket-Keeper",
+  "currentTeam": "Rajasthan Royals",
+  "teamCode": "RR",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Dhruv Jurel.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac798"
+  },
+  "name": "Donovan Ferreira",
+  "role": "Wicket-Keeper",
+  "currentTeam": "Rajasthan Royals",
+  "teamCode": "RR",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Donovan Ferreira.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac799"
+  },
+  "name": "Jofra Archer",
+  "role": "Bowler",
+  "currentTeam": "Rajasthan Royals",
+  "teamCode": "RR",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Jofra Archer.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac79a"
+  },
+  "name": "Kuldeep Sen",
+  "role": "Bowler",
+  "currentTeam": "Rajasthan Royals",
+  "teamCode": "RR",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Kuldeep Sen.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac79b"
+  },
+  "name": "Kwena Maphaka",
+  "role": "Bowler",
+  "currentTeam": "Rajasthan Royals",
+  "teamCode": "RR",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Kwena Maphaka.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac79c"
+  },
+  "name": "Lhuan-dre Pretorious",
+  "role": "Wicket-Keeper",
+  "currentTeam": "Rajasthan Royals",
+  "teamCode": "RR",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Lhuan-dre Pretorious.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac79d"
+  },
+  "name": "Nandre Burger",
+  "role": "Bowler",
+  "currentTeam": "Rajasthan Royals",
+  "teamCode": "RR",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Nandre Burger.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac79e"
+  },
+  "name": "Ravi Bishnoi",
+  "role": "Bowler",
+  "currentTeam": "Rajasthan Royals",
+  "teamCode": "RR",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Ravi Bishnoi.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac79f"
+  },
+  "name": "Ravi Singh",
+  "role": "Wicket-Keeper",
+  "currentTeam": "Rajasthan Royals",
+  "teamCode": "RR",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Ravi Singh.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7a0"
+  },
+  "name": "Ravindra Jadeja",
+  "role": "All-Rounder",
+  "currentTeam": "Rajasthan Royals",
+  "teamCode": "RR",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Ravindra Jadeja.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7a1"
+  },
+  "name": "Riyan Parag",
+  "role": "All-Rounder",
+  "currentTeam": "Rajasthan Royals",
+  "teamCode": "RR",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Riyan Parag.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7a2"
+  },
+  "name": "Sandeep Sharma",
+  "role": "Bowler",
+  "currentTeam": "Rajasthan Royals",
+  "teamCode": "RR",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Sandeep Sharma.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7a3"
+  },
+  "name": "Shimron Hetmyer",
+  "role": "Batsman",
+  "currentTeam": "Rajasthan Royals",
+  "teamCode": "RR",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Shimron Hetmyer.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7a4"
+  },
+  "name": "Shubham Dubey",
+  "role": "Batsman",
+  "currentTeam": "Rajasthan Royals",
+  "teamCode": "RR",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Shubham Dubey.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7a5"
+  },
+  "name": "Sushant Mishra",
+  "role": "Bowler",
+  "currentTeam": "Rajasthan Royals",
+  "teamCode": "RR",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Sushant Mishra.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7a6"
+  },
+  "name": "Tushar Deshpande",
+  "role": "Bowler",
+  "currentTeam": "Rajasthan Royals",
+  "teamCode": "RR",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Tushar Deshpande.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7a7"
+  },
+  "name": "Vaibhav Suryavanshi",
+  "role": "Batsman",
+  "currentTeam": "Rajasthan Royals",
+  "teamCode": "RR",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Vaibhav Suryavanshi.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7a8"
+  },
+  "name": "Vignesh Puthur",
+  "role": "Bowler",
+  "currentTeam": "Rajasthan Royals",
+  "teamCode": "RR",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Vignesh Puthur.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7a9"
+  },
+  "name": "Yash Raj Punja",
+  "role": "Bowler",
+  "currentTeam": "Rajasthan Royals",
+  "teamCode": "RR",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Yash Raj Punja.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7aa"
+  },
+  "name": "Yashasvi Jaiswal",
+  "role": "Batsman",
+  "currentTeam": "Rajasthan Royals",
+  "teamCode": "RR",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Yashasvi Jaiswal.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7ab"
+  },
+  "name": "Yudhvir Singh Charak",
+  "role": "All-Rounder",
+  "currentTeam": "Rajasthan Royals",
+  "teamCode": "RR",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Yudhvir Singh Charak.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7ac"
+  },
+  "name": "Abhinandan Singh",
+  "role": "Bowler",
+  "currentTeam": "Royal Challengers Bengaluru",
+  "teamCode": "RCB",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Abhinandan Singh.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7ad"
+  },
+  "name": "Bhuvneshwar Kumar",
+  "role": "Bowler",
+  "currentTeam": "Royal Challengers Bengaluru",
+  "teamCode": "RCB",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Bhuvneshwar Kumar.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7ae"
+  },
+  "name": "Devdutt Padikkal",
+  "role": "Batsman",
+  "currentTeam": "Royal Challengers Bengaluru",
+  "teamCode": "RCB",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Devdutt Padikkal.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7af"
+  },
+  "name": "Jacob Bethell",
+  "role": "All-Rounder",
+  "currentTeam": "Royal Challengers Bengaluru",
+  "teamCode": "RCB",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Jacob Bethell.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7b0"
+  },
+  "name": "Jacob Duffy",
+  "role": "Bowler",
+  "currentTeam": "Royal Challengers Bengaluru",
+  "teamCode": "RCB",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Jacob Duffy.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7b1"
+  },
+  "name": "Jitesh Sharma",
+  "role": "Wicket-Keeper",
+  "currentTeam": "Royal Challengers Bengaluru",
+  "teamCode": "RCB",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Jitesh Sharma.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7b2"
+  },
+  "name": "Jordan Cox",
+  "role": "Wicket-Keeper",
+  "currentTeam": "Royal Challengers Bengaluru",
+  "teamCode": "RCB",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Jordan Cox.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7b3"
+  },
+  "name": "Josh Hazlewood",
+  "role": "Bowler",
+  "currentTeam": "Royal Challengers Bengaluru",
+  "teamCode": "RCB",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Josh Hazlewood.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7b4"
+  },
+  "name": "Kanishk Chouhan",
+  "role": "All-Rounder",
+  "currentTeam": "Royal Challengers Bengaluru",
+  "teamCode": "RCB",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Kanishk Chouhan.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7b5"
+  },
+  "name": "Krunal Pandya",
+  "role": "All-Rounder",
+  "currentTeam": "Royal Challengers Bengaluru",
+  "teamCode": "RCB",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Krunal Pandya.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7b6"
+  },
+  "name": "Mangesh Yadav",
+  "role": "All-Rounder",
+  "currentTeam": "Royal Challengers Bengaluru",
+  "teamCode": "RCB",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Mangesh Yadav.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7b7"
+  },
+  "name": "Nuwan Thushara",
+  "role": "Bowler",
+  "currentTeam": "Royal Challengers Bengaluru",
+  "teamCode": "RCB",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Nuwan Thushara.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7b8"
+  },
+  "name": "Phil Salt",
+  "role": "Wicket-Keeper",
+  "currentTeam": "Royal Challengers Bengaluru",
+  "teamCode": "RCB",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Phil Salt.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7b9"
+  },
+  "name": "Rajat Patidar",
+  "role": "Batsman",
+  "currentTeam": "Royal Challengers Bengaluru",
+  "teamCode": "RCB",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Rajat Patidar.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7ba"
+  },
+  "name": "Rasikh Dar",
+  "role": "Bowler",
+  "currentTeam": "Royal Challengers Bengaluru",
+  "teamCode": "RCB",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Rasikh Dar.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7bb"
+  },
+  "name": "Romario Shepherd",
+  "role": "All-Rounder",
+  "currentTeam": "Royal Challengers Bengaluru",
+  "teamCode": "RCB",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Romario Shepherd.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7bc"
+  },
+  "name": "Satvik Deswal",
+  "role": "All-Rounder",
+  "currentTeam": "Royal Challengers Bengaluru",
+  "teamCode": "RCB",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Satvik Deswal.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7bd"
+  },
+  "name": "Suyash Sharma",
+  "role": "Bowler",
+  "currentTeam": "Royal Challengers Bengaluru",
+  "teamCode": "RCB",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Suyash Sharma.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7be"
+  },
+  "name": "Swapnil Singh",
+  "role": "All-Rounder",
+  "currentTeam": "Royal Challengers Bengaluru",
+  "teamCode": "RCB",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Swapnil Singh.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7bf"
+  },
+  "name": "Tim David",
+  "role": "All-Rounder",
+  "currentTeam": "Royal Challengers Bengaluru",
+  "teamCode": "RCB",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Tim David.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7c0"
+  },
+  "name": "Venkatesh Iyer",
+  "role": "All-Rounder",
+  "currentTeam": "Royal Challengers Bengaluru",
+  "teamCode": "RCB",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Venkatesh Iyer.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7c1"
+  },
+  "name": "Vicky Ostwal",
+  "role": "All-Rounder",
+  "currentTeam": "Royal Challengers Bengaluru",
+  "teamCode": "RCB",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Vicky Ostwal.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7c2"
+  },
+  "name": "Vihaan Malhotra",
+  "role": "All-Rounder",
+  "currentTeam": "Royal Challengers Bengaluru",
+  "teamCode": "RCB",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Vihaan Malhotra.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7c3"
+  },
+  "name": "Virat Kohli",
+  "role": "Batsman",
+  "currentTeam": "Royal Challengers Bengaluru",
+  "teamCode": "RCB",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Virat Kohli.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7c4"
+  },
+  "name": "Yash Dayal",
+  "role": "Bowler",
+  "currentTeam": "Royal Challengers Bengaluru",
+  "teamCode": "RCB",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Yash Dayal.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7c5"
+  },
+  "name": "Abhishek Sharma",
+  "role": "All-Rounder",
+  "currentTeam": "Sunrisers Hyderabad",
+  "teamCode": "SRH",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Abhishek Sharma.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7c6"
+  },
+  "name": "Amit Kumar",
+  "role": "Bowler",
+  "currentTeam": "Sunrisers Hyderabad",
+  "teamCode": "SRH",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Amit Kumar.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7c7"
+  },
+  "name": "Aniket Verma",
+  "role": "Batsman",
+  "currentTeam": "Sunrisers Hyderabad",
+  "teamCode": "SRH",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Aniket Verma.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7c8"
+  },
+  "name": "Brydon Carse",
+  "role": "All-Rounder",
+  "currentTeam": "Sunrisers Hyderabad",
+  "teamCode": "SRH",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Brydon Carse.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7c9"
+  },
+  "name": "David Payne",
+  "role": "All-Rounder",
+  "currentTeam": "Sunrisers Hyderabad",
+  "teamCode": "SRH",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/David Payne.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7ca"
+  },
+  "name": "Eshan Malinga",
+  "role": "Bowler",
+  "currentTeam": "Sunrisers Hyderabad",
+  "teamCode": "SRH",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Eshan Malinga.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7cb"
+  },
+  "name": "Harsh Dubey",
+  "role": "All-Rounder",
+  "currentTeam": "Sunrisers Hyderabad",
+  "teamCode": "SRH",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Harsh Dubey.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7cc"
+  },
+  "name": "Harshal Patel",
+  "role": "All-Rounder",
+  "currentTeam": "Sunrisers Hyderabad",
+  "teamCode": "SRH",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Harshal Patel.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7cd"
+  },
+  "name": "Heinrich Klaasen",
+  "role": "Wicket-Keeper",
+  "currentTeam": "Sunrisers Hyderabad",
+  "teamCode": "SRH",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Heinrich Klaasen.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7ce"
+  },
+  "name": "Ishan Kishan",
+  "role": "Wicket-Keeper",
+  "currentTeam": "Sunrisers Hyderabad",
+  "teamCode": "SRH",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Ishan Kishan.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7cf"
+  },
+  "name": "Jaydev Unadkat",
+  "role": "Bowler",
+  "currentTeam": "Sunrisers Hyderabad",
+  "teamCode": "SRH",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Jaydev Unadkat.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7d0"
+  },
+  "name": "Kamindu Mendis",
+  "role": "All-Rounder",
+  "currentTeam": "Sunrisers Hyderabad",
+  "teamCode": "SRH",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Kamindu Mendis.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7d1"
+  },
+  "name": "Krains Fuletra",
+  "role": "All-Rounder",
+  "currentTeam": "Sunrisers Hyderabad",
+  "teamCode": "SRH",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Krains Fuletra.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7d2"
+  },
+  "name": "Liam Livingstone",
+  "role": "All-Rounder",
+  "currentTeam": "Sunrisers Hyderabad",
+  "teamCode": "SRH",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Liam Livingstone.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7d3"
+  },
+  "name": "Nitish Kumar Reddy",
+  "role": "All-Rounder",
+  "currentTeam": "Sunrisers Hyderabad",
+  "teamCode": "SRH",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Nitish Kumar Reddy.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7d4"
+  },
+  "name": "Onkar Tarmale",
+  "role": "Bowler",
+  "currentTeam": "Sunrisers Hyderabad",
+  "teamCode": "SRH",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Onkar Tarmale.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7d5"
+  },
+  "name": "Pat Cummins",
+  "role": "Bowler",
+  "currentTeam": "Sunrisers Hyderabad",
+  "teamCode": "SRH",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Pat Cummins.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7d6"
+  },
+  "name": "Praful Hinge",
+  "role": "Bowler",
+  "currentTeam": "Sunrisers Hyderabad",
+  "teamCode": "SRH",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Praful Hinge.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7d7"
+  },
+  "name": "Sakib Hussain",
+  "role": "Bowler",
+  "currentTeam": "Sunrisers Hyderabad",
+  "teamCode": "SRH",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Sakib Hussain.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7d8"
+  },
+  "name": "Salil Arora",
+  "role": "Wicket-Keeper",
+  "currentTeam": "Sunrisers Hyderabad",
+  "teamCode": "SRH",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Salil Arora.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7d9"
+  },
+  "name": "Shivam Mavi",
+  "role": "Bowler",
+  "currentTeam": "Sunrisers Hyderabad",
+  "teamCode": "SRH",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Shivam Mavi.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7da"
+  },
+  "name": "Shivang Kumar",
+  "role": "All-Rounder",
+  "currentTeam": "Sunrisers Hyderabad",
+  "teamCode": "SRH",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Shivang Kumar.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7db"
+  },
+  "name": "Smaran Ravichandran",
+  "role": "Batsman",
+  "currentTeam": "Sunrisers Hyderabad",
+  "teamCode": "SRH",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Smaran Ravichandran.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7dc"
+  },
+  "name": "Travis Head",
+  "role": "Batsman",
+  "currentTeam": "Sunrisers Hyderabad",
+  "teamCode": "SRH",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Travis Head.png",
+  "basePrice": 1,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c7be149a32f0c02cdac7dd"
+  },
+  "name": "Zeeshan Ansari",
+  "role": "Bowler",
+  "currentTeam": "Sunrisers Hyderabad",
+  "teamCode": "SRH",
+  "imageUrl": "https://scores.iplt20.com/ipl/playerimages/Zeeshan Ansari.png",
+  "basePrice": 1,
+  "__v": 0
+}]

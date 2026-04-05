@@ -1,0 +1,296 @@
+[
+  {
+    "name": "The Untouchables",
+    "jerseyColor": "#1a9fe0",
+    "ownerName": "Messi",
+    "walletBalance": 0,
+    "players": [
+      { "playerName": "Ayush Mhatre", "boughtAt": 10.5 },
+      { "playerName": "Matthew William Short", "boughtAt": 2 },
+      { "playerName": "Priyansh Arya", "boughtAt": 17.25 },
+      { "playerName": "Prashant Veer", "boughtAt": 1 },
+      { "playerName": "Shahrukh Khan", "boughtAt": 3.25 },
+      { "playerName": "Jasprit Bumrah", "boughtAt": 26 },
+      { "playerName": "KL Rahul", "boughtAt": 22.25 },
+      { "playerName": "Pathum Nissanka", "boughtAt": 8 },
+      { "playerName": "Khaleel Ahmed", "boughtAt": 1.75 },
+      { "playerName": "Dasun Shanaka", "boughtAt": 1 },
+      { "playerName": "Karun Nair", "boughtAt": 5 },
+      { "playerName": "Urvil Patel", "boughtAt": 1 },
+      { "playerName": "Arjun Tendulkar", "boughtAt": 1 }
+    ]
+  },
+  {
+    "name": "👑 ROYAL DRAGON WARRIORS ⚔️🐉",
+    "jerseyColor": "#1a9fe0",
+    "ownerName": "D S Vishwanath",
+    "walletBalance": 0.5,
+    "players": [
+      { "playerName": "Harpreet Brar", "boughtAt": 7.5 },
+      { "playerName": "Sandeep Sharma", "boughtAt": 8.75 },
+      { "playerName": "Kamindu Mendis", "boughtAt": 7.75 },
+      { "playerName": "Prasidh Krishna", "boughtAt": 8.5 },
+      { "playerName": "Corbin Bosch", "boughtAt": 10.25 },
+      { "playerName": "Shubman Gill", "boughtAt": 18 },
+      { "playerName": "Mayank Yadav", "boughtAt": 9.75 },
+      { "playerName": "Angkrish Raghuvanshi", "boughtAt": 7 },
+      { "playerName": "Vignesh Puthur", "boughtAt": 2 },
+      { "playerName": "Mohd. Arshad Khan", "boughtAt": 1 },
+      { "playerName": "Ben Duckett", "boughtAt": 6.5 },
+      { "playerName": "Krunal Pandya", "boughtAt": 8.75 },
+      { "playerName": "Sameer Rizvi", "boughtAt": 3.75 }
+    ]
+  },
+  {
+    "name": "Vinukonda Kings",
+    "jerseyColor": "#1a9fe0",
+    "ownerName": "Pavan V",
+    "walletBalance": 0,
+    "players": [
+      { "playerName": "Trent Boult", "boughtAt": 9.75 },
+      { "playerName": "Marcus Stoinis", "boughtAt": 19 },
+      { "playerName": "Travis Head", "boughtAt": 28 },
+      { "playerName": "Suyash Sharma", "boughtAt": 4.25 },
+      { "playerName": "Rovman Powell", "boughtAt": 8.5 },
+      { "playerName": "Devdutt Padikkal", "boughtAt": 6 },
+      { "playerName": "Mayank Markande", "boughtAt": 2 },
+      { "playerName": "Quinton de Kock", "boughtAt": 8.5 },
+      { "playerName": "Ruturaj Gaikwad", "boughtAt": 7 },
+      { "playerName": "Tom Banton", "boughtAt": 1 },
+      { "playerName": "Matthew Breetzke", "boughtAt": 3.25 },
+      { "playerName": "Rahul Tripathi", "boughtAt": 1.75 },
+      { "playerName": "Ramakrishna Ghosh", "boughtAt": 1 }
+    ]
+  },
+  {
+    "name": "Sizzler's 13",
+    "jerseyColor": "#1a9fe0",
+    "ownerName": "Piyush Agarwal",
+    "walletBalance": 0,
+    "players": [
+      { "playerName": "Shashank Singh", "boughtAt": 8.25 },
+      { "playerName": "Salil Arora", "boughtAt": 1 },
+      { "playerName": "Ishan Kishan", "boughtAt": 18.25 },
+      { "playerName": "Jacob Duffy", "boughtAt": 15 },
+      { "playerName": "Mitchell Marsh", "boughtAt": 8 },
+      { "playerName": "Aniket Verma", "boughtAt": 1.25 },
+      { "playerName": "Vipraj Nigam", "boughtAt": 1 },
+      { "playerName": "Shivam Dube", "boughtAt": 17.25 },
+      { "playerName": "Ravindra Jadeja", "boughtAt": 14.5 },
+      { "playerName": "Mitchell Santner", "boughtAt": 6.5 },
+      { "playerName": "Anshul Kamboj", "boughtAt": 1 },
+      { "playerName": "Digvesh Singh", "boughtAt": 4 },
+      { "playerName": "Yuzvendra Chahal", "boughtAt": 4 }
+    ]
+  },
+  {
+    "name": "Deccan Chargers",
+    "jerseyColor": "#1a9fe0",
+    "ownerName": "Malik",
+    "walletBalance": 0.75,
+    "players": [
+      { "playerName": "Bhuvneshwar Kumar", "boughtAt": 13 },
+      { "playerName": "Ashutosh Sharma", "boughtAt": 9.75 },
+      { "playerName": "Harshal Patel", "boughtAt": 8.25 },
+      { "playerName": "Anuj Rawat", "boughtAt": 1 },
+      { "playerName": "Rajat Patidar", "boughtAt": 11.5 },
+      { "playerName": "Finn Allen", "boughtAt": 9 },
+      { "playerName": "Cameron Green", "boughtAt": 13 },
+      { "playerName": "Rahul Tewatia", "boughtAt": 7 },
+      { "playerName": "Ramandeep Singh", "boughtAt": 2.5 },
+      { "playerName": "Rachin Ravindra", "boughtAt": 9.25 },
+      { "playerName": "Tushar Deshpande", "boughtAt": 1 },
+      { "playerName": "Venkatesh Iyer", "boughtAt": 7 },
+      { "playerName": "Dewald Brevis", "boughtAt": 7 }
+    ]
+  },
+  {
+    "name": "Powerplay Assassins",
+    "jerseyColor": "#1a9fe0",
+    "ownerName": "Dhruv",
+    "walletBalance": 0.75,
+    "players": [
+      { "playerName": "Yash Thakur", "boughtAt": 6.5 },
+      { "playerName": "Ayush Badoni", "boughtAt": 5 },
+      { "playerName": "Prabhsimran Singh", "boughtAt": 6.5 },
+      { "playerName": "Will Jacks", "boughtAt": 7.5 },
+      { "playerName": "Avesh Khan", "boughtAt": 6.5 },
+      { "playerName": "Axar Patel", "boughtAt": 15 },
+      { "playerName": "Rohit Sharma", "boughtAt": 20.5 },
+      { "playerName": "Nitish Kumar Reddy", "boughtAt": 6.25 },
+      { "playerName": "Shreyas Iyer", "boughtAt": 17.75 },
+      { "playerName": "Kartik Tyagi", "boughtAt": 1.75 },
+      { "playerName": "Vaibhav Arora", "boughtAt": 1 },
+      { "playerName": "Shahbaz Ahamad", "boughtAt": 4 },
+      { "playerName": "Mukesh Kumar", "boughtAt": 1 }
+    ]
+  },
+  {
+    "name": "Decimators",
+    "jerseyColor": "#1a9fe0",
+    "ownerName": "Rithvik",
+    "walletBalance": 3,
+    "players": [
+      { "playerName": "Shardul Thakur", "boughtAt": 10.75 },
+      { "playerName": "Lungisani Ngidi", "boughtAt": 6 },
+      { "playerName": "Rashid Khan", "boughtAt": 18.25 },
+      { "playerName": "Romario Shepherd", "boughtAt": 9.25 },
+      { "playerName": "Mohammad Shami", "boughtAt": 8.75 },
+      { "playerName": "Noor Ahmad", "boughtAt": 5.25 },
+      { "playerName": "Surya Kumar Yadav", "boughtAt": 14.5 },
+      { "playerName": "Liam Livingstone", "boughtAt": 5.25 },
+      { "playerName": "Ryan Rickelton", "boughtAt": 1.75 },
+      { "playerName": "Jos Buttler", "boughtAt": 8.25 },
+      { "playerName": "Sai Kishore", "boughtAt": 7 },
+      { "playerName": "Nehal Wadhera", "boughtAt": 1 },
+      { "playerName": "Brydon Carse", "boughtAt": 1 }
+    ]
+  },
+  {
+    "name": "Rock Stars",
+    "jerseyColor": "#1a9fe0",
+    "ownerName": "Rock Stars..",
+    "walletBalance": 9,
+    "players": [
+      { "playerName": "Phil Salt", "boughtAt": 9.5 },
+      { "playerName": "Donovan Ferreira", "boughtAt": 8 },
+      { "playerName": "Hardik Pandya", "boughtAt": 23.25 },
+      { "playerName": "Zeeshan Ansari", "boughtAt": 3 },
+      { "playerName": "Jacob Bethell", "boughtAt": 10.25 },
+      { "playerName": "Vicky Ostwal", "boughtAt": 1 },
+      { "playerName": "Robin Minz", "boughtAt": 1.75 },
+      { "playerName": "Prashant Solanki", "boughtAt": 1 },
+      { "playerName": "Smaran Ravichandran", "boughtAt": 1 },
+      { "playerName": "Nandre Burger", "boughtAt": 1.25 },
+      { "playerName": "Sherfane Rutherford", "boughtAt": 15 },
+      { "playerName": "Lockie Ferguson", "boughtAt": 4.75 },
+      { "playerName": "Tristan Stubbs", "boughtAt": 11.25 }
+    ]
+  },
+  {
+    "name": "LIGHT EDITORS",
+    "jerseyColor": "#1a9fe0",
+    "ownerName": "Piyush Koushik",
+    "walletBalance": 6.75,
+    "players": [
+      { "playerName": "Marco Jansen", "boughtAt": 16.5 },
+      { "playerName": "Kuldeep Yadav", "boughtAt": 13.25 },
+      { "playerName": "Rishabh Pant", "boughtAt": 17.25 },
+      { "playerName": "Sunil Narine", "boughtAt": 18.5 },
+      { "playerName": "Deepak Chahar", "boughtAt": 6.5 },
+      { "playerName": "Ben Dwarshuis", "boughtAt": 1.25 },
+      { "playerName": "Heinrich Klaasen", "boughtAt": 14 },
+      { "playerName": "Nuwan Thushara", "boughtAt": 1 },
+      { "playerName": "Zak Foulkes", "boughtAt": 1 },
+      { "playerName": "Tripurana Vijay", "boughtAt": 1 },
+      { "playerName": "Matthew William Short", "boughtAt": 1 },
+      { "playerName": "Daksh Kamra", "boughtAt": 1 },
+      { "playerName": "Jayant Yadav", "boughtAt": 1 }
+    ]
+  },
+  {
+    "name": "Hyderabad Super Giants",
+    "jerseyColor": "#1a9fe0",
+    "ownerName": "Sai prakash Karuturi",
+    "walletBalance": 2,
+    "players": [
+      { "playerName": "Sai Sudharsan", "boughtAt": 15.75 },
+      { "playerName": "Tim David", "boughtAt": 13.5 },
+      { "playerName": "N. Tilak Varma", "boughtAt": 21.75 },
+      { "playerName": "MS Dhoni", "boughtAt": 8 },
+      { "playerName": "Jaydev Unadkat", "boughtAt": 1 },
+      { "playerName": "Naman Dhir", "boughtAt": 3.5 },
+      { "playerName": "Ashwani Kumar", "boughtAt": 1.5 },
+      { "playerName": "Abishek Porel", "boughtAt": 3.5 },
+      { "playerName": "Rinku Singh", "boughtAt": 10.5 },
+      { "playerName": "Arshdeep Singh", "boughtAt": 11.25 },
+      { "playerName": "Matheesha Pathirana", "boughtAt": 2 },
+      { "playerName": "Kuldeep Sen", "boughtAt": 1 },
+      { "playerName": "Jamie Overton", "boughtAt": 4.75 }
+    ]
+  },
+  {
+    "name": "Rising Rhinos",
+    "jerseyColor": "#1a9fe0",
+    "ownerName": "Sumanth",
+    "walletBalance": 0.25,
+    "players": [
+      { "playerName": "Riyan Parag", "boughtAt": 16.5 },
+      { "playerName": "Ravi Bishnoi", "boughtAt": 10.75 },
+      { "playerName": "Matt Henry", "boughtAt": 8 },
+      { "playerName": "Josh Hazlewood", "boughtAt": 2.25 },
+      { "playerName": "Anrich Nortje", "boughtAt": 2.75 },
+      { "playerName": "Jitesh Sharma", "boughtAt": 9 },
+      { "playerName": "Glenn Phillips", "boughtAt": 5.75 },
+      { "playerName": "Sanju Samson", "boughtAt": 21.75 },
+      { "playerName": "Ishant Sharma", "boughtAt": 1 },
+      { "playerName": "Yashasvi Jaiswal", "boughtAt": 10.25 },
+      { "playerName": "David Miller", "boughtAt": 7.25 },
+      { "playerName": "Rahul Chahar", "boughtAt": 2.5 },
+      { "playerName": "David Payne", "boughtAt": 2 }
+    ]
+  },
+  {
+    "name": "Phoenix Rising",
+    "jerseyColor": "#1a9fe0",
+    "ownerName": "Mohammed Ali",
+    "walletBalance": 5.5,
+    "players": [
+      { "playerName": "Vyshak Vijaykumar", "boughtAt": 1.5 },
+      { "playerName": "Jordan Cox", "boughtAt": 1 },
+      { "playerName": "Nicholas Pooran", "boughtAt": 15.5 },
+      { "playerName": "Shimron Hetmyer", "boughtAt": 14.5 },
+      { "playerName": "Umran Malik", "boughtAt": 2.75 },
+      { "playerName": "Matheesha Pathirana", "boughtAt": 5.5 },
+      { "playerName": "Azmatullah Omarzai", "boughtAt": 5 },
+      { "playerName": "Varun Chakaravarthy", "boughtAt": 14.5 },
+      { "playerName": "Josh Inglis", "boughtAt": 3.25 },
+      { "playerName": "Abhishek Sharma", "boughtAt": 21 },
+      { "playerName": "Tim Seifert", "boughtAt": 1 },
+      { "playerName": "Wanindu Hasaranga", "boughtAt": 7 },
+      { "playerName": "Washington Sundar", "boughtAt": 2 }
+    ]
+  },
+  {
+    "name": "Sunrisers keus",
+    "jerseyColor": "#1a9fe0",
+    "ownerName": "Shashank",
+    "walletBalance": 0.75,
+    "players": [
+      { "playerName": "Jofra Archer", "boughtAt": 10.75 },
+      { "playerName": "Dhruv Jurel", "boughtAt": 11.5 },
+      { "playerName": "Vaibhav Suryavanshi", "boughtAt": 24.75 },
+      { "playerName": "Yash Dayal", "boughtAt": 6 },
+      { "playerName": "Pat Cummins", "boughtAt": 17 },
+      { "playerName": "Blessing Muzarabani", "boughtAt": 9.25 },
+      { "playerName": "Abdul Samad", "boughtAt": 1.25 },
+      { "playerName": "Nitish Rana", "boughtAt": 7.75 },
+      { "playerName": "Jason Holder", "boughtAt": 1 },
+      { "playerName": "Aiden Markram", "boughtAt": 7 },
+      { "playerName": "Shubham Dubey", "boughtAt": 1 },
+      { "playerName": "Mangesh Yadav", "boughtAt": 1 },
+      { "playerName": "Shivam Mavi", "boughtAt": 1 }
+    ]
+  },
+  {
+    "name": "The Nawabs",
+    "jerseyColor": "#1a9fe0",
+    "ownerName": "Gowri Shankar",
+    "walletBalance": 1,
+    "players": [
+      { "playerName": "Kagiso Rabada", "boughtAt": 16 },
+      { "playerName": "Virat Kohli", "boughtAt": 29 },
+      { "playerName": "Ajinkya Rahane", "boughtAt": 10.5 },
+      { "playerName": "Mohammed Siraj", "boughtAt": 13 },
+      { "playerName": "T. Natarajan", "boughtAt": 6.5 },
+      { "playerName": "Mitchell Starc", "boughtAt": 10.75 },
+      { "playerName": "Prithvi Shaw", "boughtAt": 5.25 },
+      { "playerName": "Sarfaraz Khan", "boughtAt": 1.5 },
+      { "playerName": "Manish Pandey", "boughtAt": 1.5 },
+      { "playerName": "Kyle Jamieson", "boughtAt": 2 },
+      { "playerName": "Nishant Sindhu", "boughtAt": 1 },
+      { "playerName": "Raj Angad Bawa", "boughtAt": 1 },
+      { "playerName": "Cooper Connolly", "boughtAt": 1 }
+    ]
+  }
+]
