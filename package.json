@@ -1,0 +1,26 @@
+{
+  "name": "ipl-fantasy",
+  "version": "1.0.0",
+  "description": "IPL Fantasy League 2026",
+  "scripts": {
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "seed:players": "cd backend/scripts && node seedPlayers.js",
+    "seed:users": "cd backend/scripts && node seedUsers.js",
+    "seed:teams": "cd backend/scripts && node seedTeams.js",
+    "seed:mappings": "cd backend/scripts && node seedMappings.js",
+    "seed:images": "cd backend && node scripts/downloadImages.js",
+    "seed:all": "npm run seed:players && npm run seed:users && npm run seed:teams && npm run seed:mappings",
+    "build:frontend": "cd frontend && npm run build",
+    "start:backend": "cd backend && node server.js",
+    "start:frontend": "cd frontend && npx vite --host 0.0.0.0 --port 5173",
+    "setup": "npm run install:all && npm run seed:all && npm run seed:images && npm run build:frontend",
+    "start": "pm2 start ecosystem.config.js",
+    "stop": "pm2 stop ecosystem.config.js",
+    "restart": "pm2 restart ecosystem.config.js",
+    "logs": "pm2 logs",
+    "deploy": "npm run setup && npm run start"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
