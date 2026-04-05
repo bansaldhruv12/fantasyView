@@ -1,7 +1,7 @@
 import { createContext, useContext, useState, useEffect } from 'react';
 import axios from 'axios';
 
-const BASE_URL = 'http://localhost:5050';
+const BASE_URL = '';
 const DataContext = createContext(null);
 
 export function DataProvider({ children }) {

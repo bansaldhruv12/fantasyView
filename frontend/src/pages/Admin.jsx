@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 
-const BASE_URL = 'http://localhost:5050';
+const BASE_URL = '';
 
 function Admin() {
   const [token, setToken] = useState(null);

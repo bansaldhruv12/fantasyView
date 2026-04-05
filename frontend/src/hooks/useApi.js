@@ -1,7 +1,7 @@
 import { useState, useEffect, useCallback } from 'react';
 import axios from 'axios';
 
-const BASE_URL = 'http://localhost:5050';
+const BASE_URL = '';
 
 export default function useApi(path) {
   const [data, setData] = useState(null);
