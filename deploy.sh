@@ -2,88 +2,72 @@
 set -e
 
 # ─────────────────────────────────────────────────────────
-# IPL Fantasy - EC2 Deployment Script
-# Usage: ./deploy.sh <EC2_HOST> <SSH_KEY_PATH> [--seed]
-# Example: ./deploy.sh ec2-user@54.123.45.67 ~/.ssh/my-key.pem --seed
+# IPL Fantasy - EC2 Deploy (local build + upload)
+# Usage: ./deploy.sh <USER@HOST> <SSH_KEY_PATH> [--seed]
 # ─────────────────────────────────────────────────────────
 
-EC2_HOST="${1:?Usage: ./deploy.sh <EC2_HOST> <SSH_KEY_PATH> [--seed]}"
-SSH_KEY="${2:?Usage: ./deploy.sh <EC2_HOST> <SSH_KEY_PATH> [--seed]}"
+EC2_HOST="${1:?Usage: ./deploy.sh <USER@HOST> <SSH_KEY_PATH> [--seed]}"
+SSH_KEY="${2:?Usage: ./deploy.sh <USER@HOST> <SSH_KEY_PATH> [--seed]}"
 SEED="${3:-}"
 REMOTE_USER=$(echo "$EC2_HOST" | cut -d@ -f1)
 REMOTE_DIR="/home/${REMOTE_USER}/ipl-fantasy"
-REPO_URL="$(git config --get remote.origin.url)"
-BRANCH="$(git rev-parse --abbrev-ref HEAD)"
 
-SSH_CMD="ssh -i $SSH_KEY -o StrictHostKeyChecking=no"
+ssh_run() {
+  ssh -i "$SSH_KEY" -o StrictHostKeyChecking=no "$EC2_HOST" "$1"
+}
 
 echo "========================================="
-echo "  IPL Fantasy - Deploying to EC2"
-echo "========================================="
-echo "  Host:   $EC2_HOST"
-echo "  Branch: $BRANCH"
-echo "  Dir:    $REMOTE_DIR"
+echo "  IPL Fantasy - Deploy to EC2"
 echo "========================================="
 
-# Step 1: Pull latest code
+# Step 1: Build locally
 echo ""
-echo "[1/5] Pulling latest code..."
-$SSH_CMD $EC2_HOST << EOF
-  cd $REMOTE_DIR || { echo "Directory not found. Run setup-ec2.sh first."; exit 1; }
-  git fetch origin
-  git reset --hard origin/$BRANCH
-EOF
-
-# Step 2: Install dependencies
-echo ""
-echo "[2/5] Installing dependencies..."
-$SSH_CMD $EC2_HOST << EOF
-  cd $REMOTE_DIR
-  if command -v bun &> /dev/null; then
-    bun install --frozen-lockfile 2>/dev/null || bun install
-  else
-    npm ci
-  fi
-EOF
-
-# Step 3: Build
-echo ""
-echo "[3/5] Building Next.js..."
-$SSH_CMD $EC2_HOST << EOF
-  cd $REMOTE_DIR
-  npm run build
-EOF
-
-# Step 4: Seed (optional)
-if [ "$SEED" = "--seed" ]; then
-  echo ""
-  echo "[4/5] Running database seed..."
-  $SSH_CMD $EC2_HOST << EOF
-    cd $REMOTE_DIR
-    npm run seed
-EOF
+echo "[1/5] Building locally..."
+if [ ! -d ".next" ]; then
+  bun next build
 else
-  echo ""
-  echo "[4/5] Skipping seed (use --seed flag to seed)"
+  echo "  .next/ exists, skipping build (delete .next/ to force rebuild)"
 fi
 
-# Step 5: Restart PM2
+# Step 2: Prepare remote
 echo ""
-echo "[5/5] Restarting PM2..."
-$SSH_CMD $EC2_HOST << EOF
-  cd $REMOTE_DIR
-  pm2 reload ecosystem.config.js --update-env || pm2 start ecosystem.config.js
-  pm2 save
-EOF
+echo "[2/5] Preparing remote server..."
+ssh_run "mkdir -p $REMOTE_DIR && (command -v bun &>/dev/null && echo 'Bun ready' || (sudo apt-get install -y unzip &>/dev/null && curl -fsSL https://bun.sh/install | bash)) && echo 'Bun:' \$HOME/.bun/bin/bun --version"
 
-# Verify health
+# Step 3: Upload artifacts
 echo ""
-echo "Verifying health endpoint..."
-sleep 3
-HEALTH=$($SSH_CMD $EC2_HOST "curl -s http://localhost:3000/api/health" 2>/dev/null || echo '{"status":"error"}')
-echo "Health: $HEALTH"
+echo "[3/5] Uploading build artifacts..."
+rsync -az --progress \
+  -e "ssh -i $SSH_KEY -o StrictHostKeyChecking=no" \
+  --exclude='node_modules' \
+  --exclude='backend' \
+  --exclude='frontend' \
+  --exclude='.git' \
+  --exclude='.claude' \
+  --exclude='*.pem' \
+  --delete \
+  ./ "$EC2_HOST:$REMOTE_DIR/"
 
+# Step 4: Install deps + env
+echo ""
+echo "[4/5] Installing dependencies..."
+ssh_run "export BUN_INSTALL=\$HOME/.bun && export PATH=\$BUN_INSTALL/bin:\$PATH && cd $REMOTE_DIR && test -f .env.local || printf 'MONGO_URI=mongodb://localhost:27017/fantasy_cricket\nJWT_SECRET=ipl_fantasy_secret_2026\nESPN_SERIES_ID=8048\n' > .env.local && bun install --production"
+
+# Step 4b: Seed
+if [ "$SEED" = "--seed" ]; then
+  echo ""
+  echo "[4b] Seeding database..."
+  ssh_run "export BUN_INSTALL=\$HOME/.bun && export PATH=\$BUN_INSTALL/bin:\$PATH && cd $REMOTE_DIR && bun run scripts/seed.ts"
+fi
+
+# Step 5: Start PM2
+echo ""
+echo "[5/5] Starting app..."
+ssh_run "export BUN_INSTALL=\$HOME/.bun && export PATH=\$BUN_INSTALL/bin:\$PATH && cd $REMOTE_DIR && (command -v pm2 &>/dev/null || bun add -g pm2) && pm2 delete ipl-fantasy 2>/dev/null; pm2 start ecosystem.config.js && pm2 save && sleep 3 && curl -s http://localhost:5173/api/health"
+
+IP=$(echo "$EC2_HOST" | cut -d@ -f2)
 echo ""
 echo "========================================="
-echo "  Deployment complete!"
+echo "  Deploy complete!"
+echo "  App: http://$IP:3000"
 echo "========================================="

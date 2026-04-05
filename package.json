@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start",
+    "start": "bun --bun next start",
     "lint": "eslint",
     "seed": "bun run scripts/seed.ts",
     "download-images": "bun run scripts/downloadImages.ts"

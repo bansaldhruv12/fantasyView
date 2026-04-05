@@ -1,12 +1,16 @@
+const os = require('os');
+const path = require('path');
+
 module.exports = {
   apps: [
     {
       name: 'ipl-fantasy',
-      script: 'node_modules/.bin/next',
-      args: 'start',
+      script: '/home/ubuntu/.bun/bin/bun',
+      args: '--bun next start',
+      interpreter: 'none',
       env: {
         NODE_ENV: 'production',
-        PORT: 3000,
+        PORT: 5173,
       },
       instances: 1,
       autorestart: true,
