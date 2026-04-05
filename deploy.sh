@@ -60,6 +60,11 @@ if [ "$SEED" = "--seed" ]; then
   ssh_run "export BUN_INSTALL=\$HOME/.bun && export PATH=\$BUN_INSTALL/bin:\$PATH && cd $REMOTE_DIR && bun run scripts/seed.ts"
 fi
 
+# Step 4c: Auto-resolve unresolved players
+echo ""
+echo "[4c] Auto-resolving player name mismatches..."
+ssh_run "export BUN_INSTALL=\$HOME/.bun && export PATH=\$BUN_INSTALL/bin:\$PATH && cd $REMOTE_DIR && bun run scripts/auto-resolve.ts"
+
 # Step 5: Start PM2
 echo ""
 echo "[5/5] Starting app..."
@@ -69,5 +74,5 @@ IP=$(echo "$EC2_HOST" | cut -d@ -f2)
 echo ""
 echo "========================================="
 echo "  Deploy complete!"
-echo "  App: http://$IP:3000"
+echo "  App: http://$IP:5173"
 echo "========================================="

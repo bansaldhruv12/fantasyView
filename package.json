@@ -8,6 +8,7 @@
     "start": "bun --bun next start",
     "lint": "eslint",
     "seed": "bun run scripts/seed.ts",
+    "auto-resolve": "bun run scripts/auto-resolve.ts",
     "download-images": "bun run scripts/downloadImages.ts"
   },
   "dependencies": {
