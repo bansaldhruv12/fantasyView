@@ -13,8 +13,20 @@ const adminRouter = require('./src/routes/admin');
 
 const app = express();
 
-app.use(cors());
+app.use(cors({
+  origin: '*',
+}));
 app.use(express.json());
+
+app.get('/api/health', async (req, res) => {
+  const mongoStatus = mongoose.connection.readyState === 1 ? 'connected' : 'disconnected';
+  res.status(mongoStatus === 'connected' ? 200 : 503).json({
+    status: mongoStatus === 'connected' ? 'ok' : 'degraded',
+    uptime: process.uptime(),
+    mongo: mongoStatus,
+    timestamp: new Date().toISOString(),
+  });
+});
 
 app.use('/api/matches', matchesRouter);
 app.use('/api/teams', teamsRouter);
