@@ -14,5 +14,5 @@
   { "name": "Sai prakash Karuturi", "email": "k.saiprakash@keus.in", "password": "keus2026", "isAdmin": false },
   { "name": "Shashank", "email": "shashank@keus.in", "password": "keus2026", "isAdmin": false },
   { "name": "Gowri Shankar", "email": "g.v.gowri94@gmail.com", "password": "keus2026", "isAdmin": false },
-  { "name": "admin", "email": "admin@iplf.in", "password": "admin2026", "isAdmin": true }
+  { "name": "admin", "email": "admin@keus.in", "password": "StrongPassword", "isAdmin": true }
 ]

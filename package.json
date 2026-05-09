@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "bun --bun next build",
     "start": "bun --bun next start",
     "lint": "eslint",
     "seed": "bun run scripts/seed.ts",
@@ -21,7 +21,7 @@
     "jsonwebtoken": "^9.0.3",
     "lucide-react": "^1.7.0",
     "mongoose": "^9.4.1",
-    "next": "16.2.2",
+    "next": "^16.2.2",
     "node-cron": "^4.2.1",
     "react": "19.2.4",
     "react-dom": "19.2.4",

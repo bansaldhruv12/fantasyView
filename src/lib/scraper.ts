@@ -1,12 +1,11 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 import axios from "axios";
-import * as cheerio from "cheerio";
 
 const USER_AGENT =
   "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36";
 
 const ESPN_API_BASE = "https://site.web.api.espn.com/apis/site/v2/sports/cricket/8048/summary";
-const ESPN_SERIES_URL = "https://www.espn.com/cricket/scores/series/8048/season/2026/ipl";
+const ESPN_SCOREBOARD_URL = "https://site.api.espn.com/apis/site/v2/sports/cricket/8048/scoreboard?dates=2026";
 
 const TEAM_CODE_MAP: Record<string, string> = {
   "Chennai Super Kings": "CSK",
@@ -63,29 +62,31 @@ function extractOutDetails(linescore: any): any {
 
 export async function fetchCompletedMatchIds() {
   try {
-    console.log("Fetching series page:", ESPN_SERIES_URL);
-    const response = await axios.get(ESPN_SERIES_URL, {
+    console.log("Fetching scoreboard:", ESPN_SCOREBOARD_URL);
+    const response = await axios.get(ESPN_SCOREBOARD_URL, {
       headers: { "User-Agent": USER_AGENT },
       timeout: 30000,
     });
-    const html = response.data;
-    const $ = cheerio.load(html);
+
+    const events: any[] = response.data?.events || [];
     const matches: any[] = [];
 
-    $('a[href*="/scorecard/"]').each((_, el) => {
-      const href = $(el).attr("href");
-      if (!href) return;
-      const scorecardMatch = href.match(/\/scorecard\/(\d+)\//);
-      if (!scorecardMatch) return;
-      const matchId = scorecardMatch[1];
-      if (matches.find((m) => m.matchId === matchId)) return;
-      const fullUrl = href.startsWith("http") ? href : `https://www.espn.com${href.startsWith("/") ? "" : "/"}${href}`;
-      const slugMatch = href.match(/\/scorecard\/\d+\/(.+)/);
-      const slug = slugMatch ? slugMatch[1] : "";
-      const matchNumMatch = slug.match(/(\d+(?:st|nd|rd|th)-match)/i);
-      const matchNumber = matchNumMatch ? matchNumMatch[1].replace("-", " ") : "";
-      matches.push({ matchId, url: fullUrl, matchNumber, slug });
-    });
+    for (const event of events) {
+      if (event.status?.type?.state !== "post") continue;
+
+      const matchId = String(event.id || "");
+      if (!matchId) continue;
+
+      const scorecardLink = (event.links || []).find(
+        (l: any) => Array.isArray(l.rel) && l.rel.includes("scorecard")
+      );
+      const url: string = scorecardLink?.href || "";
+      const slug = url.includes("/scorecard/") ? url.split("/scorecard/")[1].split("?")[0] : "";
+      const descMatch = (event.description || "").match(/(\d+(?:st|nd|rd|th)\s+match)/i);
+      const matchNumber = descMatch ? descMatch[1].toLowerCase() : "";
+
+      matches.push({ matchId, url, matchNumber, slug });
+    }
 
     console.log(`Found ${matches.length} completed matches`);
     return matches;
